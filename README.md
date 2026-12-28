@@ -1,5 +1,20 @@
 # Agile-Process
 
+ Agile-Process
+
+# Project title
+Learning Agile Fundamentals and Team Setup
+
+# Team members
+Kadlag Pradnya
+More Sima
+
+# Project description
+To learn the concepts of Agile and establish an effective team collaboration workflow.  
+
+# Tools & technologies 
+ GitHub and Markdown documentation. 
+
 # Tasks:  
 • Analyze and provide a summary of the Agile Manifesto and its 12 principles, including relevant real-world examples.  
 • Assemble a team of three to five students and choose a mini-project domain (web, app, or API). 
